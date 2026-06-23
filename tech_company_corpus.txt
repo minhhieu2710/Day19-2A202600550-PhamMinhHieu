@@ -1,0 +1,24 @@
+OpenAI là một công ty nghiên cứu trí tuệ nhân tạo được thành lập vào năm 2015.
+OpenAI được thành lập bởi Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, Wojciech Zaremba và John Schulman.
+Sản phẩm nổi bật nhất của OpenAI là ChatGPT, được ra mắt vào tháng 11 năm 2022.
+OpenAI cũng phát triển các mô hình ngôn ngữ lớn như GPT-4 và mô hình tạo video Sora.
+Microsoft đã đầu tư 13 tỷ USD vào OpenAI để tích hợp công nghệ AI vào các sản phẩm của mình.
+Microsoft được thành lập vào năm 1975 bởi Bill Gates và Paul Allen.
+Satya Nadella hiện đang giữ chức vụ Giám đốc điều hành (CEO) của Microsoft.
+Microsoft sở hữu mạng xã hội nghề nghiệp LinkedIn và nền tảng quản lý mã nguồn GitHub.
+Google là một công ty công nghệ đa quốc gia được thành lập vào năm 1998 bởi Larry Page và Sergey Brin.
+Sundar Pichai là CEO hiện tại của Google và công ty mẹ Alphabet.
+Google phát triển mô hình trí tuệ nhân tạo Gemini để cạnh tranh trực tiếp với GPT-4 của OpenAI.
+Google đã mua lại nền tảng chia sẻ video YouTube vào năm 2006 với giá 1.65 tỷ USD.
+YouTube được thành lập vào năm 2005 bởi Chad Hurley, Steve Chen và Jawed Karim.
+Apple được thành lập vào năm 1976 bởi Steve Jobs, Steve Wozniak và Ronald Wayne.
+Tim Cook hiện là CEO của Apple, tiếp quản vị trí này sau khi Steve Jobs qua đời.
+Apple đã mua lại công ty máy tính NeXT vào năm 1997 nhằm đưa Steve Jobs quay trở lại công ty.
+Steve Jobs từng sáng lập ra NeXT và hãng phim hoạt hình Pixar sau khi rời Apple vào năm 1985.
+Elon Musk đã rời ban quản trị của OpenAI vào năm 2018 do xung đột lợi ích với Tesla.
+Elon Musk là CEO của Tesla và SpaceX, đồng thời là người sáng lập công ty AI mới mang tên xAI.
+xAI được thành lập vào năm 2023 và đã phát triển mô hình ngôn ngữ lớn Grok.
+Meta, trước đây là Facebook, được thành lập vào năm 2004 bởi Mark Zuckerberg và các bạn học tại Harvard.
+Meta đã mua lại ứng dụng chia sẻ hình ảnh Instagram vào năm 2012 với giá 1 tỷ USD.
+Instagram được thành lập bởi Kevin Systrom và Mike Krieger vào năm 2010.
+Meta cũng mua lại ứng dụng nhắn tin WhatsApp vào năm 2014 với giá 19 tỷ USD từ Jan Koum và Brian Acton.
